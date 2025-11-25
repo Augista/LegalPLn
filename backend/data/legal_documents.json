@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doc_1",
+    "title": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+    "content": "PEMBUKAAN: Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa dan oleh sebab itu, maka penjajahan di atas dunia harus dihapuskan karena tidak sesuai dengan perikemanusiaan dan perikeadilan. Negara Indonesia yang merdeka itu berdasar atas Ketuhanan Yang Maha Esa, kemanusiaan yang adil dan beradab, persatuan Indonesia, dan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, serta dengan mewujudkan suatu keadilan sosial bagi seluruh rakyat Indonesia.",
+    "document_type": "constitution",
+    "source_url": "https://www.dpr.go.id/",
+    "embedding": []
+  },
+  {
+    "id": "doc_2",
+    "title": "UU No. 8 Tahun 1997 tentang Dokumen Perusahaan",
+    "content": "Pasal 1 ayat (1): Perusahaan adalah setiap bentuk usaha yang melakukan kegiatan ekonomi dengan tujuan memperoleh keuntungan dan atau manfaat lainnya. Pasal 2: Pembukuan sebagaimana dimaksud dalam Pasal 1 adalah pencatatan, peringkasan, pengikhtisaran, dan penyelenggaraan data dan informasi keuangan yang berasal dari transaksi usaha.",
+    "document_type": "regulation",
+    "source_url": "https://www.peraturan.bpk.go.id/",
+    "embedding": []
+  },
+  {
+    "id": "doc_3",
+    "title": "UU No. 13 Tahun 2003 tentang Ketenagakerjaan",
+    "content": "Pasal 1 ayat (1): Hubungan kerja adalah hubungan antara pengusaha dengan pekerja/buruh berdasarkan suatu perjanjian kerja, yang mempunyai unsur pekerjaan, upah, dan perintah. Pasal 2: Pembukaan Undang-Undang ini menunjukkan bahwa Undang-Undang tentang Ketenagakerjaan berasaskan atas Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+    "document_type": "regulation",
+    "source_url": "https://www.peraturan.bpk.go.id/",
+    "embedding": []
+  }
+]

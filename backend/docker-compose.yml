@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  legal-ai-backend:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
+    environment:
+      - LLM_MODEL_NAME=meta-llama/Llama-2-7b-hf
+      - EMBEDDING_MODEL_NAME=intfloat/multilingual-e5-large
+      - WHISPER_MODEL=large
+      - WHISPER_LANGUAGE=id
+      - LOG_LEVEL=INFO
+    command: python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload

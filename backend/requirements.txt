@@ -1,0 +1,28 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+pydantic-settings==2.1.0
+# LLM & Model Dependencies
+torch==2.1.0
+transformers==4.35.0
+peft==0.7.1
+bitsandbytes==0.41.3
+accelerate==0.25.0
+# Embeddings & Search
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+numpy==1.24.3
+# Document Processing
+pypdf==3.17.1
+python-docx==0.8.11
+# Audio Processing
+librosa==0.10.0
+soundfile==0.12.1
+openai-whisper==20231117
+pyannote.audio==3.0.1
+webrtcvad==2.0.10
+scipy==1.11.4
+# Utilities
+aiofiles==23.2.1
+requests==2.31.0
